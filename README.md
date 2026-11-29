@@ -10,14 +10,17 @@ A Taiwan civil law study on family maintenance obligations, forced heirship, and
 - 以繼承開始時合理可得的資料一次確定保障總額。既存債務依法優先清償，剩餘遺產不足時，依法定扶養權利人的既有順位分配。
 - 現行遺產酌給涵蓋部分事實依賴。共同繼承人平等、最低參與及防止遺囑支配也可能具有獨立理由，適用對象及強度須另行證成。
 
-## 文件與版本
+## v1.1.0 文件與版本
 
-- [正式論文 Markdown](paper/從生前到死後_正式修訂論文.md)　GitHub 可閱讀的全文，內文註號連到文末註釋。
-- [正式論文 Word](paper/從生前到死後_正式修訂論文.docx)　相同作者欄、正文、表格和引註，供繁體中文閱讀與編修。註釋以 Word 原生腳註呈現。 [直接下載 .docx](https://github.com/wylin5614/from-life-to-death-inheritance-law/raw/refs/tags/v1.0.0/paper/%E5%BE%9E%E7%94%9F%E5%89%8D%E5%88%B0%E6%AD%BB%E5%BE%8C_%E6%AD%A3%E5%BC%8F%E4%BF%AE%E8%A8%82%E8%AB%96%E6%96%87.docx)
-- [實質修訂對照](research-notes/論文實質修訂對照.md)　記錄第一輪獨立審查的三項主要修訂。
-- [引註及法源核查表](research-notes/引註及法源核查表.md)　依正文命題定位原始法源、裁判及文獻。
+- [正式論文 Markdown](paper/從生前到死後_v1.1.0.md)　GitHub 可閱讀的全文，註號連到文末註釋。
+- [正式論文 Word](paper/從生前到死後_v1.1.0.docx)　正文及註釋與 Markdown 一致，採 Word 原生腳註。 [直接下載 Word](https://github.com/wylin5614/from-life-to-death-inheritance-law/raw/refs/tags/v1.1.0/paper/%E5%BE%9E%E7%94%9F%E5%89%8D%E5%88%B0%E6%AD%BB%E5%BE%8C_v1.1.0.docx)
+- [實質修訂說明](research-notes/v1.1.0_實質修訂說明.md)　比對第一版及本次調整。
+- [研究原創性與論證形成紀錄](research-notes/研究原創性與論證形成紀錄.md)　列出各階段可驗證的研究形成內容及證據界線。
+- [引註及法源核查](research-notes/v1.1.0_引註及法源核查.md)　定位新增及實質調整的法源、裁判及德國原著。
 
-研究由前七輪的體系審查、案例對照與文獻核讀發展為初稿，經第一輪獨立審查後完成此次實質修訂。第三輪獨立原件未定位，研究歷程按可核材料記載。本次發布為 [v1.0.0](https://github.com/wylin5614/from-life-to-death-inheritance-law/tree/v1.0.0)。Markdown 與 Word 內容相同，研究截止日為 2026 年 11 月 28 日。第1149條的零給付同型裁判尚未確認。院版第1149條依草案處理，身分型保障的最終類別、比例及救濟仍有分歧。
+本版於2026年11月29日修訂，研究基準日為2026年11月28日。新版從法定分配的意思補充功能與特留分對有效遺囑的強制限制出發，說明生前扶養已是臺灣民法對財產自由的強制限制，並以此檢驗死後生活保障的理由與範圍。既存債務優先、扶養權利人順位、一次估值及清算與甲乙模型的結論延續第一版。
+
+研究由前七輪的體系審查、案例及文獻核讀發展為初稿，經第一輪獨立審查後發布。第三輪獨立原件未定位，早期對話的逐字內容目前亦未核到。第1149條零給付同型裁判尚未確認，院版第1149條依草案處理，身分型保障的最終類別、比例及救濟仍有分歧。可回查 [v1.1.0 發布](https://github.com/wylin5614/from-life-to-death-inheritance-law/releases/tag/v1.1.0) 與 [v1.0.0 發布](https://github.com/wylin5614/from-life-to-death-inheritance-law/releases/tag/v1.0.0)。
 
 ## 作者與 AI 協作
 
@@ -25,9 +28,9 @@ A Taiwan civil law study on family maintenance obligations, forced heirship, and
 
 ## 引用
 
-> 林琬瑩（2026）。《從生前到死後——以扶養義務重新建立特留分制度》（v1.0.0）。GitHub 公開修訂論文。
+> 林琬瑩（2026）。《從生前到死後——以扶養義務重新建立特留分制度》（v1.1.0）。GitHub 公開修訂論文。
 
-引用請附 [v1.0.0 固定版本](https://github.com/wylin5614/from-life-to-death-inheritance-law/tree/v1.0.0)；引用特定段落可附章節或 Word 版頁碼。[CITATION.cff](CITATION.cff) 提供可機讀的引文資料。四方公開協作署名見上方及論文作者欄。
+引用請附 [v1.1.0 固定版本](https://github.com/wylin5614/from-life-to-death-inheritance-law/tree/v1.1.0)；引用特定段落可附章節或 Word 版頁碼。[CITATION.cff](CITATION.cff) 提供可機讀的引文資料。四方公開協作署名見上方及論文作者欄。
 
 ## 授權與第三方素材
 
