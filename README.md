@@ -12,8 +12,8 @@ A Taiwan civil law study on family maintenance obligations, forced heirship, and
 
 ## v1.1.0 文件與版本
 
-- [正式論文 Markdown](paper/從生前到死後_v1.1.0.md)　GitHub 可閱讀的全文，註號連到文末註釋。
-- [正式論文 Word](paper/從生前到死後_v1.1.0.docx)　正文及註釋與 Markdown 一致，採 Word 原生腳註。 [直接下載 Word](https://github.com/wylin5614/from-life-to-death-inheritance-law/raw/refs/tags/v1.1.0/paper/%E5%BE%9E%E7%94%9F%E5%89%8D%E5%88%B0%E6%AD%BB%E5%BE%8C_v1.1.0.docx)
+- [正式論文 Markdown](papers/從生前到死後_v1.1.0.md)　GitHub 可閱讀的全文，註號連到文末註釋。
+- [正式論文 Word](papers/從生前到死後_v1.1.0.docx)　正文及註釋與 Markdown 一致，採 Word 原生腳註。 [直接下載 Word](https://github.com/wylin5614/from-life-to-death-inheritance-law/raw/refs/tags/v1.1.0/paper/%E5%BE%9E%E7%94%9F%E5%89%8D%E5%88%B0%E6%AD%BB%E5%BE%8C_v1.1.0.docx)
 - [實質修訂說明](research-notes/v1.1.0_實質修訂說明.md)　比對第一版及本次調整。
 - [研究原創性與論證形成紀錄](research-notes/研究原創性與論證形成紀錄.md)　列出各階段可驗證的研究形成內容及證據界線。
 - [引註及法源核查](research-notes/v1.1.0_引註及法源核查.md)　定位新增及實質調整的法源、裁判及德國原著。
@@ -40,6 +40,6 @@ A Taiwan civil law study on family maintenance obligations, forced heirship, and
 
 ## 其他文章
 
-- [保羅哥到底表達了什麼？——從棒球算命與 Kregos 重新思考編輯著作的保護客體](paper/保羅哥到底表達了什麼.md)
+- [保羅哥到底表達了什麼？——從棒球算命與 Kregos 重新思考編輯著作的保護客體](papers/保羅哥到底表達了什麼.md)
 
 《從生前到死後》及其研究資料的授權見上節。此處另行發布的文章依著作權法及權利人另行授權的範圍利用。
