@@ -37,3 +37,9 @@ A Taiwan civil law study on family maintenance obligations, forced heirship, and
 論文、README 與公開研究說明中，作者依法有權授權的原創內容採 [Creative Commons Attribution 4.0 International（CC BY 4.0）](https://creativecommons.org/licenses/by/4.0/) 授權。可以複製、fork、分享、改作及商業利用。再利用時請依授權條件適當署名、附上授權連結，並標示所做修改。 [授權全文](LICENSE)
 
 引述、轉連或提及的第三方法規、裁判、學術著作、資料庫與其他素材，依各自的權利狀態及原始使用條件處理。本庫的 CC BY 4.0 授權範圍限於上述有權授權的原創內容。
+
+## 其他文章
+
+- [保羅哥到底表達了什麼？——從棒球算命與 Kregos 重新思考編輯著作的保護客體](paper/保羅哥到底表達了什麼.md)
+
+《從生前到死後》及其研究資料的授權見上節。此處另行發布的文章依著作權法及權利人另行授權的範圍利用。
